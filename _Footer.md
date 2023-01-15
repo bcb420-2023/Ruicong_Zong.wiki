@@ -1,1 +1,1 @@
-![](file:///Users/apple/Desktop/68747470733a2f2f692e6372656174697665636f6d6d6f6e732e6f72672f6c2f62792f342e302f38307831352e706e67.png)
+[{{CC-BY}}](https://creativecommons.org/licenses/by/4.0/)
