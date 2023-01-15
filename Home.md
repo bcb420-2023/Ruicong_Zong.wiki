@@ -1,1 +1,7 @@
 Welcome to the Ruicong_Zong wiki!
+
+# About me
+Name: Ruicong (Rico) Zong
+Major: 4th year Bioinfo specialist 
+Email: ruicong.zong@mail.utoronto.ca 
+
