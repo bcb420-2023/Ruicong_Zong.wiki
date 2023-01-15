@@ -1,5 +1,3 @@
-## 1.0 Account Set up 
-
 **Objective:** Set up the GitHub repository and Docker for the course\
 **Time estimate:** 2h; **Taken:** 3h \
 **Date started:** 2023-01-15 ; **Completed: 2023-01-15** 
