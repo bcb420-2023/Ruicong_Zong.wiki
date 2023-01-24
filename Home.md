@@ -6,4 +6,5 @@ Major: 4th year Bioinfo specialist \
 Email: ruicong.zong@mail.utoronto.ca 
 
 ## Journal
-[Account Set up ](https://github.com/bcb420-2023/Ruicong_Zong/wiki/1.-Account-Set-up)
+[Account Set up](https://github.com/bcb420-2023/Ruicong_Zong/wiki/1.-Account-Set-up)
+[Homework1](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework1)
