@@ -10,10 +10,13 @@
 * a. We use Bulk RNASeq sequence for this course. It is relatively smaller amount of RNA compare to single cell RNASeq. \
 * b. Bulk RNASeq analysis first takes the FASTQ files (shredded RNAs), which are generated directly from the machine and maps them into transcriptome based on reference genome. Then it uses quantification tools to count the number of read associated with each gene. Finally, normalization... 
 * To sequencing protein, we use Mass spectrometry, which is similar to RNASeq in a sense. 
+* The database we use to retrieve Gene expression data is Gene expression omnibus (GEO). 
+* R-package that uses GEO is called GEOmetadb. They use metadata of GEO. 
+ 
 ***
 
 **Conclusion and Outlook**\
-Very useful information about GitHub wiki editing and docker that could be supportive in my future research. 
+
 ***
 
 **Reference**\
