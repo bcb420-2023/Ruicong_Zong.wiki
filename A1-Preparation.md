@@ -1,1 +1,20 @@
-ss
+**Objective:** Pereration for A1\
+**Time estimate:** 1h; **Taken:** 2h \
+**Date started:** 2023-02-02 ; **Completed: 2023-02-02** 
+***
+
+**Procesure**
+* Ways to sequencing genes.\
+* 1. DNA microarray: use chips that have wheels on it. On each wheel there are probes to attach to shredded DNAs. Sequences are measured through the illumination of the fluorescence on each wheel.\
+* 2. RNASeq: The next generation sequencing technique that sequence the shredded RNA directly through machine and align them to get the overall sequence. \ 
+* a. We use Bulk RNASeq sequence for this course. It is relatively smaller amount of RNA compare to single cell RNASeq. \
+* b. Bulk RNASeq analysis first takes the FASTQ files (shredded RNAs), which are generated directly from the machine and maps them into transcriptome based on reference genome. Then it uses quantification tools to count the number of read associated with each gene. Finally, normalization... \
+* To sequencing protein, we use Mass spectrometry, which is similar to RNASeq in a sense. 
+***
+
+**Conclusion and Outlook**\
+Very useful information about GitHub wiki editing and docker that could be supportive in my future research. 
+***
+
+**Reference**\
+https://bcb420-2023.github.io/R_basics/r-install.html#r_docker
