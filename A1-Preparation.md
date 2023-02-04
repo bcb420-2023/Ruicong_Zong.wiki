@@ -12,13 +12,13 @@
 * To sequencing protein, we use Mass spectrometry, which is similar to RNASeq in a sense. 
 * The database we use to retrieve Gene expression data is Gene expression omnibus (GEO). 
 * R-package that uses GEO is called GEOmetadb. They use metadata of GEO. 
-* We can use SQL to retrieve desired data from EGO using GEOmetadb
- 
+* We can use SQL syntax in GEOmetadb to retrieve desired data from EGO using GEOmetadb
+* Detailed R scripts for retrieving and processing data from GEO database using GEOmetadb will be uploaded to GitHub in the form of NoteBook. 
 ***
 
 **Conclusion and Outlook**\
-jjj
+This unit provides us a very useful insights about how to retrieve and process data from GEO data base using GEOdatadb R package. 
 ***
 
 **Reference**\
-https://bcb420-2023.github.io/R_basics/r-install.html#r_docker
+https://q.utoronto.ca/courses/294979
