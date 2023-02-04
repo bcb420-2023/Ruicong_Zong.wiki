@@ -17,7 +17,7 @@
 ***
 
 **Conclusion and Outlook**\
-This unit provides us a very useful insights about how to retrieve and process data from GEO data base using GEOdatadb R package. 
+This unit provides us some very useful insights about how to retrieve and process data from GEO data base using GEOdatadb R package. 
 ***
 
 **Reference**\
