@@ -13,7 +13,7 @@
 * The database we use to retrieve Gene expression data is Gene expression omnibus (GEO). 
 * R-package that uses GEO is called GEOmetadb. They use metadata of GEO. 
 * We can use SQL syntax in GEOmetadb to retrieve desired data from EGO using GEOmetadb
-* Detailed R scripts for retrieving and processing data from GEO database using GEOmetadb will be uploaded to GitHub in the form of NoteBook. 
+* Detailed R scripts for retrieving and processing data from GEO database using GEOmetadb will be uploaded to GitHub in the form of  [R NoteBook](https://github.com/bcb420-2023/Ruicong_Zong/blob/main/A1.Rmd) 
 ***
 
 **Conclusion and Outlook**\
