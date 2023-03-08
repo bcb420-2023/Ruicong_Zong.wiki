@@ -9,5 +9,5 @@ Email: ruicong.zong@mail.utoronto.ca
 [Account Set up](https://github.com/bcb420-2023/Ruicong_Zong/wiki/1.-Account-Set-up)\
 [Homework1: Docker](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework1)\
 [A1 Preparation ](https://github.com/bcb420-2023/Ruicong_Zong/wiki/A1-Preparation)\
-[Homework2: Annotation Sources](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework2)
+[Homework2: Annotation Sources](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework2)\
 [Homework3: G:Profiler] (https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework3:-G:Profiler)
