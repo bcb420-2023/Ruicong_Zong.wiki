@@ -1,6 +1,6 @@
 **Objective:** Use the given list of genes as query set and run a gprofiler enrichment analysis\
 **Time estimate:** 1h; **Taken:** 1h \
-**Date started:** 2023-03-07 ; **Completed: 2023-03-08** 
+**Date started: 2023-03-07** ; **Completed: 2023-03-08** 
 ***
 
 **Answers for questions**
