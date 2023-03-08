@@ -30,5 +30,5 @@ Yes, it is found annotated only in GO:BP\
 ***
 
 **Conclusion and Outlook**\
-Finding data base for different biological data is an essential skill in bioinformatics.  
+Very useful insights about how to use g:profiler.  
 ***
