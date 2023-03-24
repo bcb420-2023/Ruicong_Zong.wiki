@@ -21,11 +21,11 @@ Using
 
 3. What is its pvalue, ES, NES and FDR associated with it.\
 0.87, 2.6, 0 \
-0.86, -2.96, 0\
+0.86, -2.96, 0
 
 4. How many genes in its leading edge?\
 147\
-79\
+79
 5. What is the top gene associated with this geneset.\
 FBN1\
 PROCR
