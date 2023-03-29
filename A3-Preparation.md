@@ -18,7 +18,7 @@
 ***
 
 **Conclusion and Outlook**\
-This assignment is the last pice of the RNASeq analysis. I get a very interesting and promising result that both aligns the paper discoveries and promoting some new insights about Alzheimer's that the original paper didn't mention. Through this coruse I have really learnt a lot about what bioinformatician would do in the real world research, and abundant RNASeq analysis skills that I believe will be very useful in my future researches.  
+This assignment is the last pice of the RNASeq analysis. There has been some very interesting and promising results that both aligns the paper discoveries and promoting some new insights about Alzheimer's that the original paper didn't mention. Through this coruse I have really learnt a lot about what bioinformatician would do in the real world research, and abundant RNASeq analysis skills that I believe will be very useful in my future studies.  
 ***
 
 **Reference**\
