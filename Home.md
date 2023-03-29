@@ -13,4 +13,4 @@ Email: ruicong.zong@mail.utoronto.ca
 [Homework3: G:Profiler](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework3:-G:Profiler)\
 [A2 Preparation](https://github.com/bcb420-2023/Ruicong_Zong/wiki/A2-Preparation)\
 [Homework4: GSEA](https://github.com/bcb420-2023/Ruicong_Zong/wiki/Homework4:-GSEA)\
-[A2 Preparation](https://github.com/bcb420-2023/Ruicong_Zong/wiki/A3-Preparation)
+[A3 Preparation](https://github.com/bcb420-2023/Ruicong_Zong/wiki/A3-Preparation)
