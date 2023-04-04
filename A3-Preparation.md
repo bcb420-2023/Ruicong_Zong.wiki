@@ -8,9 +8,31 @@
 - In the second part of the assignment, we calculate the differential expression of the genes by categorizing them into two types, test and control. Then, we calculate their differential p value to find the significantly differentiated genes and identify them being up-ragulated ot down-regulated through their fold change. Finally, we use G:profiler a thresholded gene set enrichment analysis to see the pathways where these significantly differentiated up-regulated genes and down-regulated genes are participate in.
 - In the third part of the assignment, we will run a non-thresholded gene set enrichment analysis with GSEA and visualize the result with Cytoscape and analysis these pathways.  
 1. Run Non-thresholded Gene set Enrichment Analysis (GSEA)
+
+3016 / 5126 gene sets are up-regulated\
+733 gene sets are significant at FDR < 25%\
+339 gene sets are significantly enriched at nominal p-value < 1%\
+691 gene sets are significantly enriched at nominal p-value < 5%\
+The top pathway is CADHERIN SIGNALING PATHWAY with NOM p-value of 0.000
+
+2110 / 5126 gene sets are down-regulated\
+737 gene sets are significantly enriched at FDR < 25%\
+335 gene sets are significantly enriched at nominal pvalue < 1%\
+601 gene sets are significantly enriched at nominal pvalue < 5%\
+The top pathway is MITOCHONDRIAL TRANSLATION INITIATION with NOM p-value of 0.000
+
 2. Get the result and compare it to G:profiler result. 
+
+In the result from G:profiler, there are 82 pathways with p-value <= 0.05 in the significantly differentiated up-ragualted genes. In the result form GSEA, there are 691 pathways with p-value <= 0.05 are up-regualted.  In the result from G:profiler, there are 3 pathways with p-value <= 0.05 in the significantly differentiated up-ragualted genes. In the result form GSEA, there are 601 pathways with p-value <= 0.05 are down-regualted. 
+
+If we compare the two methods quality wise, even though the number of pathways returned by GSEA are significantly more than G:profiler, the overall quality of the results are both promising. The reason why GSEA returns more pathways than G:profiler is that GSEA analysis also include the genes that are not significantly differentiated in the tests and controls. Thus, these non-significantly differentiated genes will compose more pathways together with significantly differentiated genes in both up and down regulated genes. 
+
+Since we are interested in the Alzheimer’s disease target genes and pathways, thus we are more interested in the pathways that are related to neural transmitting. The top result from GSEA up-regulated genes is CADHERIN SIGNALING PATHWAY which is the pathway that highly involved in cell-cell interactions such as neural signal transmitting. The top result form G:profiler up-regulated genes is neuron migration, which is also highly involved in neurons. 
+
+These two method are both insightful in enrichment analysis. However, this is not a straight forward comparison. As I mentioned above, GSEA analysis also include the genes that are not significantly differentiated in the tests and controls, while G:profiler only consider genes that are significantly differentiated. In other words, these two methods are performed on the same foundation.
+
 3. Visualize your Gene set Enrichment Analysis in Cytoscape with the help of Enrichment map app. 
-4. Annotate the network with AutoAnnotate app.  
+4. Annotate the network with AutoAnnotate app.
 5. Collapse your network to a theme network.
 6. Interpretation and detailed view of results, in which I will choose one of the pathways to interoperate more detailedly. 
 7. I will choose SYNAPSE ORGANIZATION pathway [GO:0050808](https://www.ebi.ac.uk/QuickGO/term/GO:0050808), because this pathways is up-regulated in the test group, which aligns with the discoveries in the paper. And more importantly, this pathway contains the APOE gene which is the centre of our analysis.
